@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+sign_language_env/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (if large)
+dataset/
+
+# OS
+.DS_Store
